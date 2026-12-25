@@ -16,49 +16,44 @@
 
 <img src="garage/stack.svg" width="100%" alt="AI and vision — Python, PyTorch, TrOCR, OpenCV. Web and data — TypeScript, React, Django, PostgreSQL. Cloud and development — AWS, Docker, Supabase, Git.">
 
-<img src="garage/section3.svg" width="100%" alt="PROJECT ACTIVITY">
+<img src="garage/section3.svg" width="100%" alt="UNDER THE HOOD">
 
-<a href="https://github.com/RevvedupSoham#js-contribution-activity"><img src="garage/activity.svg" width="100%" alt="Commit counts for five project repositories, including team commits, 26 December 2026"></a>
+<h3>Machine Learning &amp; Data Science</h3>
 
-<p align="center"><a href="https://github.com/RevvedupSoham?tab=repositories">All repositories</a>　·　<a href="https://github.com/RevvedupSoham#js-contribution-activity">Contribution history</a></p>
+<p><img src="garage/badges/python.svg" height="30" alt="Python"> <img src="garage/badges/pytorch.svg" height="30" alt="PyTorch"> <img src="garage/badges/tensorflow.svg" height="30" alt="TensorFlow"> <img src="garage/badges/scikitlearn.svg" height="30" alt="scikit-learn"> <img src="garage/badges/keras.svg" height="30" alt="Keras"> <img src="garage/badges/opencv.svg" height="30" alt="OpenCV"> <img src="garage/badges/mlflow.svg" height="30" alt="MLflow"></p>
 
-<img src="garage/section4.svg" width="100%" alt="UNDER THE HOOD">
+<h3>Data Handling &amp; Visualization</h3>
 
-<h3>Machine Learning & Data Science</h3>
+<p><img src="garage/badges/numpy.svg" height="30" alt="NumPy"> <img src="garage/badges/pandas.svg" height="30" alt="Pandas"> <img src="garage/badges/matplotlib.svg" height="30" alt="Matplotlib"> <img src="garage/badges/plotly.svg" height="30" alt="Plotly"> <img src="garage/badges/scipy.svg" height="30" alt="SciPy"> <img src="garage/badges/powerbi.svg" height="30" alt="Power BI"></p>
 
-<p><img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white" alt="Keras"> <img src="https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue" alt="mlflow"></p>
+<h3>Backend &amp; Frameworks</h3>
 
-<h3>Data Handling & Visualization</h3>
+<p><img src="garage/badges/django.svg" height="30" alt="Django"> <img src="garage/badges/djangorest.svg" height="30" alt="Django REST"> <img src="garage/badges/fastapi.svg" height="30" alt="FastAPI"> <img src="garage/badges/flask.svg" height="30" alt="Flask"> <img src="garage/badges/nodejs.svg" height="30" alt="Node.js"> <img src="garage/badges/laravel.svg" height="30" alt="Laravel"></p>
 
-<p><img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black" alt="Matplotlib"> <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white" alt="Plotly"> <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power Bi"></p>
+<h3>Frontend &amp; Web</h3>
 
-<h3>Backend & Frameworks</h3>
-
-<p><img src="https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/DJANGO-REST-ff1709?style=flat&logo=django&logoColor=white" alt="DjangoREST"> <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" alt="FastAPI"> <img src="https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white" alt="NodeJS"> <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white" alt="Laravel"></p>
-
-<h3>Frontend & Web</h3>
-
-<p><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white" alt="TailwindCSS"></p>
+<p><img src="garage/badges/html5.svg" height="30" alt="HTML5"> <img src="garage/badges/javascript.svg" height="30" alt="JavaScript"> <img src="garage/badges/tailwindcss.svg" height="30" alt="Tailwind CSS"></p>
 
 <h3>Databases</h3>
 
-<p><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white" alt="MariaDB"> <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white" alt="Neo4j"></p>
+<p><img src="garage/badges/mysql.svg" height="30" alt="MySQL"> <img src="garage/badges/mongodb.svg" height="30" alt="MongoDB"> <img src="garage/badges/mariadb.svg" height="30" alt="MariaDB"> <img src="garage/badges/neo4j.svg" height="30" alt="Neo4j"></p>
 
 <h3>Programming Languages</h3>
 
-<p><img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python"> <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white" alt="PHP"></p>
+<p><img src="garage/badges/python.svg" height="30" alt="Python"> <img src="garage/badges/c.svg" height="30" alt="C"> <img src="garage/badges/java.svg" height="30" alt="Java"> <img src="garage/badges/php.svg" height="30" alt="PHP"></p>
+
+<img src="garage/section4.svg" width="100%" alt="PROJECT ACTIVITY">
+
+<a href="https://github.com/RevvedupSoham#js-contribution-activity"><img src="garage/activity.svg" width="100%" alt="Commit counts for five project repositories, including team commits, 26 December 2026"></a>
+
+<p align="center"><a href="https://github.com/RevvedupSoham?tab=repositories"><img src="garage/nav0.svg" width="49%" alt="All repositories"></a> <a href="https://github.com/RevvedupSoham#js-contribution-activity"><img src="garage/nav1.svg" width="49%" alt="Contribution history"></a></p>
 
 <img src="garage/section5.svg" width="100%" alt="GITHUB STATS">
 
-<p><img src="https://github-readme-stats.vercel.app/api?username=RevvedupSoham&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats"><br/></p>
+<p align="center"><img width="384" src="https://github-readme-stats-fast.vercel.app/api?username=RevvedupSoham&show_icons=true&bg_color=060C19&title_color=57F2FF&text_color=DCE9FF&icon_color=BD92FF&border_color=334970&hide_rank=true&card_width=495" alt="GitHub stats"> <img width="384" src="https://streak-stats.demolab.com?user=RevvedupSoham&background=060C19&border=334970&stroke=334970&ring=BD92FF&fire=57F2FF&currStreakNum=F4F8FF&sideNums=F4F8FF&currStreakLabel=57F2FF&sideLabels=57F2FF&dates=B5C6E4" alt="Contribution streak"></p>
 
-<p><img src="https://streak-stats.demolab.com?user=RevvedupSoham&theme=dark&hide_border=false" alt="Contribution streak"><br/></p>
+<img src="garage/section6.svg" width="100%" alt="RANDOM DEV QUOTE">
 
+<p align="center"><img height="210" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"></p>
 
-<h3>✍️ Random Dev Quote</h3>
-
-<p><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Random dev quote"></p>
-
-<hr>
-
-
+<img src="garage/finish.svg" width="100%" alt="Soham Dutta">
