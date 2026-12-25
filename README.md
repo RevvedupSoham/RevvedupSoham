@@ -54,12 +54,11 @@
 
 <p><img src="https://streak-stats.demolab.com?user=RevvedupSoham&theme=dark&hide_border=false" alt="Contribution streak"><br/></p>
 
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RevvedupSoham&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used languages"></p>
 
 <h3>✍️ Random Dev Quote</h3>
 
 <p><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Random dev quote"></p>
 
 <hr>
-<p><img src="https://komarev.com/ghpvc/?username=RevvedupSoham&label=Profile%20views&color=087ea4&style=flat" alt="Profile views"></p>
+
 
